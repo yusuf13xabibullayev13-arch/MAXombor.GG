@@ -1,0 +1,11 @@
+d{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "tovar",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "ombor",
+  "start_url": "/",
+  "theme_color": "#ffffff"
+}
